@@ -16,8 +16,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 
-  <!-- O "?v=11" força o navegador a baixar a versão nova. Suba o número (12, 13...) sempre que mudar o CSS ou algum .js -->
-  <link rel="stylesheet" href="style.css?v=11">
+  <!-- O "?v=12" força o navegador a baixar a versão nova. Suba o número (13, 14...) sempre que mudar o CSS ou algum .js -->
+  <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 
@@ -185,6 +185,47 @@ qc.measure_all()</pre>
         <h2>Projetos</h2>
         <span class="comentario">$ ls -la projetos/</span>
       </div>
+
+      <!-- Projeto em destaque: o Qubit Lab -->
+      <article class="cartao destaque">
+        <div class="cartao-topo">q[0..n] ─[H]─[●]─[⊕]─ Simulador_de_portas_quanticas/  <span class="p"># projeto em destaque</span></div>
+        <div class="destaque-corpo">
+          <div class="cartao-corpo">
+            <h3>Qubit Lab · jogo de portas quânticas</h3>
+            <p>Um jogo de quebra-cabeça em que cada fase é uma bancada de laboratório criogênico: fios de qubits, encaixes
+              para portas e um detector que acende quando o estado final bate com o alvo. Por baixo, um simulador quântico
+              que eu escrevi do zero em NumPy: cada porta é uma matriz, e cada jogada, uma multiplicação de matriz por vetor.</p>
+            <ul class="destaque-lista">
+              <li>esfera de Bloch animada e som gerado a partir do estado (superposição, fase e colapso soam diferente)</li>
+              <li>de estados de Bell e GHZ ao algoritmo de Deutsch, à busca de Grover e ao teletransporte</li>
+              <li>Modo Colapso, cartas colecionáveis e a explicação de cada fase em notação de Dirac</li>
+              <li>testes com pytest e um solver que confere que toda fase tem solução e não tem atalho</li>
+            </ul>
+            <div class="tags">python · numpy · pygame-ce · pytest · pyinstaller · github actions</div>
+            <a class="link-projeto" href="https://github.com/TiagoRodriguesskt/Simulador_de_portas_quanticas" target="_blank" rel="noopener">ver código ↗</a>
+          </div>
+          <div class="destaque-lado">
+            <!-- Bancada em miniatura: H no q0, CNOT, e o detector que acende (estado de Bell) -->
+            <svg class="bancada" viewBox="0 0 240 120" role="img" aria-label="Circuito: porta H no primeiro qubit, CNOT e um detector aceso">
+              <line x1="10" y1="40" x2="200" y2="40" />
+              <line x1="10" y1="85" x2="200" y2="85" />
+              <text x="4" y="30">q0</text>
+              <text x="4" y="75">q1</text>
+              <rect class="porta-h" x="48" y="26" width="28" height="28" />
+              <text class="rotulo" x="62" y="45">H</text>
+              <line class="cnot" x1="120" y1="40" x2="120" y2="96" />
+              <circle class="ctrl" cx="120" cy="40" r="5" />
+              <circle class="alvo" cx="120" cy="85" r="11" />
+              <circle class="detector" cx="212" cy="62" r="13" />
+            </svg>
+            <div class="numeros">
+              <div><strong>100</strong><span>fases</span></div>
+              <div><strong>34</strong><span>portas</span></div>
+              <div title="Windows, Linux e macOS"><strong>3</strong><span>sistemas</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
 
       <div class="grade">
         <article class="cartao">
@@ -424,8 +465,8 @@ qc.measure_all()</pre>
     <span>nenhum qubit sofreu decoerência na construção deste site</span>
   </footer>
 
-  <script src="artigos.js?v=11"></script>
-  <script src="badges.js?v=11"></script>
-  <script src="script.js?v=11"></script>
+  <script src="artigos.js?v=12"></script>
+  <script src="badges.js?v=12"></script>
+  <script src="script.js?v=12"></script>
 </body>
 </html>

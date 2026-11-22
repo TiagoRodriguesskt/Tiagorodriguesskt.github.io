@@ -734,7 +734,8 @@ measure q -> c;`,
     },
     projetos() {
       escrever(
-`meu_universo_cientifico/   emaranhamento, decoerência, três corpos, Manim…
+`Simulador_de_portas_quanticas/  ★ Qubit Lab: jogo de portas quânticas, 100 fases, simulador em NumPy
+meu_universo_cientifico/   emaranhamento, decoerência, três corpos, Manim…
 criptografia_de_cesar/     cifra clássica em Python
 Python_Cheat_Sheet/        referência de Python para ciência computacional`);
       escrever('digite github para ver todos os repositórios', 'ok');

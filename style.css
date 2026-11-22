@@ -590,6 +590,36 @@ select {
 .link-projeto { font-size: 13px; color: var(--a1); text-decoration: none; }
 .link-projeto:hover { text-decoration: underline; }
 
+/* Projeto em destaque (Qubit Lab): ocupa a largura toda, acima da grade */
+.cartao.destaque { margin-bottom: 18px; }
+.destaque-corpo { display: grid; grid-template-columns: minmax(0, 1fr) 260px; }
+.destaque-lista { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.7; }
+.destaque-lista li::marker { color: var(--a1); }
+.destaque-lado {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  padding: 22px;
+  border-left: 1px solid var(--borda);
+}
+.bancada { width: 100%; max-width: 280px; height: auto; margin: 0 auto; }
+.bancada line { stroke: var(--fio-claro); stroke-width: 1.5; }
+.bancada text { font-family: var(--mono, monospace); font-size: 11px; fill: var(--suave); }
+.bancada .porta-h { fill: var(--painel); stroke: var(--a1); stroke-width: 1.5; }
+.bancada .rotulo { fill: var(--a1); font-size: 14px; text-anchor: middle; }
+.bancada .cnot { stroke: var(--a1); }
+.bancada .ctrl { fill: var(--a1); }
+.bancada .alvo { fill: none; stroke: var(--a1); stroke-width: 1.5; }
+.bancada .detector { fill: var(--a2); stroke: var(--a2); animation: detector 2.4s ease-in-out infinite; }
+@keyframes detector {
+  0%, 100% { fill-opacity: .15; filter: none; }
+  50% { fill-opacity: .9; filter: drop-shadow(0 0 6px var(--a2)); }
+}
+.numeros { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; }
+.numeros strong { display: block; font-family: var(--titulo); font-size: 24px; color: var(--forte); }
+.numeros span { font-size: 12px; color: var(--suave); }
+
 .mais-projetos { margin: 20px 0 0; font-size: 14px; }
 .mais-projetos a { color: var(--apagado); text-decoration: none; transition: color .2s; }
 .mais-projetos a:hover { color: var(--a1); }
@@ -991,6 +1021,8 @@ select {
   .certificado-final { flex-direction: column; align-items: flex-start; gap: 16px; padding: 20px; }
   .cf-estado { width: 64px; height: 64px; font-size: 22px; }
   .artico { flex-direction: column; gap: 16px; padding: 18px; }
+  .destaque-corpo { grid-template-columns: 1fr; }
+  .destaque-lado { border-left: 0; border-top: 1px solid var(--borda); }
   .artico-filme { width: 100%; height: 120px; }
 }
 

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Autor** | Tiago Rodrigues · [GitHub](https://github.com/TiagoRodriguesskt) · [LinkedIn](https://www.linkedin.com/in/tiago-rodrigues-0b5417124/) |
-| **Versão** | 1.9 |
+| **Versão** | 1.10 |
 | **Data** | novembro de 2026 |
 | **Tecnologias** | HTML5, CSS3, JavaScript (ES2020+), Canvas 2D |
 | **Dependências** | nenhuma biblioteca; apenas Google Fonts |
@@ -115,7 +115,7 @@ Das ideias apresentadas, três foram escolhidas e outras foram acrescentadas par
 
 Os textos de exemplo foram trocados por dados reais, em ordem:
 
-1. **GitHub:** leitura dos repositórios públicos para escolher os projetos em destaque (`meu_universo_cientifico` e `criptografia_de_cesar`).
+1. **GitHub:** leitura dos repositórios públicos para escolher os projetos em destaque (`Simulador_de_portas_quanticas`, o Qubit Lab, além de `meu_universo_cientifico` e `criptografia_de_cesar`).
 2. **Credly:** os badges (14 recebidos em novembro de 2026), com imagens oficiais e link de verificação, mais os 15 que ainda faltam no programa da IBM, marcados como "em andamento".
 3. **Experiência:** cargo, empresa e atividades na CSU Digital.
 4. **LinkedIn e e-mail:** botões de contato.
@@ -739,4 +739,5 @@ Classes disponíveis para `escrever`: `'ok'` (verde), `'med'` (âmbar), `'erro'`
 | 1.6 | nov 2026 | Badges em `badges.js`: os 27 do programa IBM Z (MSA Level 1) separados em Fundamentos, Núcleo e Conclusão, os pendentes como "em andamento"; certificado final em andamento (previsto ago 2027); barra de progresso, filtros e grupo "Aprendizado contínuo"; comando `certificados --todos`; versão `?v=8` |
 | 1.7 | nov 2026 | Fundamentos completo: Enterprise Design Thinking Practitioner e Lifelong Professional Skills (o "Working in a Digital World: Professional Skills" do programa) concluídos; progresso 12 de 27; versão `?v=9` |
 | 1.8 | nov 2026 | Curiosidade na seção Projetos: a medalha Arctic Code Vault Contributor do GitHub, com link para os primeiros exercícios (Aprendendo-Python, 2019); comando `artico` (ou `svalbard`) no terminal; versão `?v=10` |
-| **1.9** | nov 2026 | O cofre do Ártico vira interativo (bloco 10 do `script.js`): canvas com um rolo de filme de bits e neve, botão "medir o estado" e texto honesto (o repositório que foi para o cofre não está mais acessível); versão `?v=11` |
+| 1.9 | nov 2026 | O cofre do Ártico vira interativo (bloco 10 do `script.js`): canvas com um rolo de filme de bits e neve, botão "medir o estado" e texto honesto (o repositório que foi para o cofre não está mais acessível); versão `?v=11` |
+| **1.10** | nov 2026 | Projeto em destaque na seção Projetos: Qubit Lab (Simulador_de_portas_quanticas), com circuito em miniatura e detector que pulsa; comando `projetos` atualizado; versão `?v=12` |
