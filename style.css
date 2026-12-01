@@ -620,6 +620,53 @@ select {
 .numeros strong { display: block; font-family: var(--titulo); font-size: 24px; color: var(--forte); }
 .numeros span { font-size: 12px; color: var(--suave); }
 
+/* Pesquisa em andamento (Atalhos no Espaço-Tempo): mesmo molde do destaque, na cor da "medição" */
+.cartao.pesquisa { border-color: color-mix(in srgb, var(--a2) 45%, var(--borda)); }
+.cartao.pesquisa:hover { border-color: var(--a2); box-shadow: 0 20px 44px -26px var(--a2); }
+.cartao.pesquisa .destaque-lista li::marker { color: var(--a2); }
+.links-pesquisa { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.cartao.pesquisa .link-projeto { color: var(--a2); }
+
+/* Linha do tempo das 6 fases */
+.fases {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--apagado);
+}
+.fases li { padding-top: 8px; border-top: 3px solid var(--fio); }
+.fases li span { display: block; color: var(--suave); }
+.fases li.feita { border-top-color: var(--a1); }
+.fases li.atual { border-top-color: var(--a2); color: var(--texto); }
+.fases li.atual span { color: var(--a2); }
+.fases li.atual span::after { content: ' ● agora'; animation: piscar 1.6s ease-in-out infinite; }
+@keyframes piscar { 50% { opacity: .25; } }
+
+/* Diagrama do buraco de minhoca */
+.minhoca { width: 100%; max-width: 280px; height: auto; margin: 0 auto; }
+.minhoca .folha { fill: none; stroke: var(--fio-claro); stroke-width: 1.5; }
+.minhoca .anel { fill: none; stroke: var(--fio); stroke-width: 1; stroke-dasharray: 3 3; }
+.minhoca .garganta { fill: none; stroke: var(--a2); stroke-width: 1.5; }
+.minhoca text { font-family: var(--mono, monospace); font-size: 10px; fill: var(--suave); }
+.minhoca .rotulo-b0 { fill: var(--a2); }
+.minhoca .viajante {
+  fill: var(--a1);
+  filter: drop-shadow(0 0 4px var(--a1));
+  offset-path: path('M18 23 H62 C100 23 120 42 120 70 C120 98 140 117 178 117 H222');
+  animation: atravessar 5s ease-in-out infinite;
+}
+@keyframes atravessar {
+  0% { offset-distance: 0%; opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { offset-distance: 100%; opacity: 0; }
+}
+
 .mais-projetos { margin: 20px 0 0; font-size: 14px; }
 .mais-projetos a { color: var(--apagado); text-decoration: none; transition: color .2s; }
 .mais-projetos a:hover { color: var(--a1); }
@@ -1028,6 +1075,7 @@ select {
 
 @media (max-width: 560px) {
   .grade, .grade-4 { grid-template-columns: 1fr; }
+  .fases { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 12px; }
   .certs-lista { grid-template-columns: 1fr; }
   .terminal-linha label { display: none; }
 }
@@ -1041,4 +1089,6 @@ select {
     transition-duration: .01ms !important;
   }
   .js .revelar { opacity: 1; transform: none; }
+  /* sem animação, o viajante fica parado na garganta do buraco de minhoca */
+  .minhoca .viajante { animation: none !important; offset-distance: 50%; }
 }

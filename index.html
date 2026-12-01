@@ -16,8 +16,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 
-  <!-- O "?v=12" força o navegador a baixar a versão nova. Suba o número (13, 14...) sempre que mudar o CSS ou algum .js -->
-  <link rel="stylesheet" href="style.css?v=12">
+  <!-- O "?v=13" força o navegador a baixar a versão nova. Suba o número (14, 15...) sempre que mudar o CSS ou algum .js -->
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 
@@ -185,6 +185,61 @@ qc.measure_all()</pre>
         <h2>Projetos</h2>
         <span class="comentario">$ ls -la projetos/</span>
       </div>
+
+      <!-- Pesquisa em andamento: Atalhos no Espaço-Tempo (fica na frente de todos os projetos) -->
+      <article class="cartao destaque pesquisa" id="pesquisa">
+        <div class="cartao-topo medida">● em andamento · pesquisa/Atalhos-no-Espaco-Tempo/  <span class="p"># pesquisa em destaque</span></div>
+        <div class="destaque-corpo">
+          <div class="cartao-corpo">
+            <h3>Atalhos no Espaço-Tempo · pesquisa em andamento</h3>
+            <p>Um estudo de seis anos, de dez/2026 a nov/2032, sobre os "atalhos" que a Relatividade Geral permite no papel:
+              métricas de dobra (<em>warp drives</em>), buracos de minhoca atravessáveis e o preço que a física cobra por eles,
+              ou seja, energia negativa, condições de energia e causalidade. Sigo a literatura na ordem em que ela foi
+              construída, de Morris &amp; Thorne (1988) e Alcubierre (1994) até os artigos de 2026.</p>
+            <ul class="destaque-lista">
+              <li>cada artigo ganha um fichamento em LaTeX e, sempre que possível, um script em Python que reproduz o resultado principal</li>
+              <li>primeira simulação pronta: o buraco de minhoca de Morris &amp; Thorne (1988), interativo</li>
+              <li>busca automática por artigos novos todo mês, que entram no plano no ano certo</li>
+              <li>fecha com uma monografia e uma contribuição própria, com ER = EPR como tema candidato</li>
+            </ul>
+
+            <!-- As 6 fases do plano. Para avançar, mova a classe "atual" para a fase seguinte e marque a anterior com "feita" -->
+            <ol class="fases" aria-label="Fases do plano de estudo">
+              <li class="atual"><span>ano 1</span>fundamentos</li>
+              <li><span>ano 2</span>relatividade geral</li>
+              <li><span>ano 3</span>energia e causalidade</li>
+              <li><span>ano 4</span>energia negativa quântica</li>
+              <li><span>ano 5</span>fronteira numérica</li>
+              <li><span>ano 6</span>monografia</li>
+            </ol>
+
+            <div class="tags">relatividade geral · python · numpy · scipy · sympy · matplotlib · latex</div>
+            <div class="links-pesquisa">
+              <a class="link-projeto" href="https://github.com/TiagoRodriguesskt/Estrutura-inicial-do-projeto-Atalhos-no-Espa-o-Tempo" target="_blank" rel="noopener">ver repositório ↗</a>
+              <a class="link-projeto" href="https://github.com/TiagoRodriguesskt/Estrutura-inicial-do-projeto-Atalhos-no-Espa-o-Tempo/blob/main/ARTIGOS.md" target="_blank" rel="noopener">lista de artigos ↗</a>
+            </div>
+          </div>
+          <div class="destaque-lado">
+            <!-- Diagrama de imersão de um buraco de minhoca: duas regiões ligadas por uma garganta, e um viajante atravessando -->
+            <svg class="minhoca" viewBox="0 0 240 140" role="img" aria-label="Diagrama de um buraco de minhoca: duas regiões do espaço ligadas por uma garganta, com um ponto atravessando de uma para a outra">
+              <ellipse class="anel" cx="120" cy="48" rx="34" ry="5" />
+              <ellipse class="anel" cx="120" cy="92" rx="34" ry="5" />
+              <path class="folha" d="M10 28 H62 C98 28 108 44 108 70 M230 28 H178 C142 28 132 44 132 70" />
+              <path class="folha" d="M10 112 H62 C98 112 108 96 108 70 M230 112 H178 C142 112 132 96 132 70" />
+              <ellipse class="garganta" cx="120" cy="70" rx="12" ry="3.5" />
+              <text x="12" y="20">região A</text>
+              <text x="12" y="130">região B</text>
+              <text class="rotulo-b0" x="140" y="74">b₀</text>
+              <circle class="viajante" r="4" />
+            </svg>
+            <div class="numeros">
+              <div><strong>6</strong><span>anos</span></div>
+              <div title="24 artigos principais, 7 sobre ER = EPR e 4 das buscas mensais"><strong>35</strong><span>artigos</span></div>
+              <div><strong>2032</strong><span>monografia</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
 
       <!-- Projeto em destaque: o Qubit Lab -->
       <article class="cartao destaque">
@@ -382,7 +437,7 @@ qc.measure_all()</pre>
           <div class="cartao-topo">∂ fisica/</div>
           <div class="cartao-corpo">
             <h3>Física</h3>
-            <p>Mecânica clássica e gravitação, levadas para o computador em simulações como a do problema dos três corpos.</p>
+            <p>Mecânica clássica e gravitação, levadas para o computador em simulações como a do problema dos três corpos. Agora, a Relatividade Geral, na pesquisa Atalhos no Espaço-Tempo.</p>
           </div>
         </article>
         <article class="cartao">
@@ -465,8 +520,8 @@ qc.measure_all()</pre>
     <span>nenhum qubit sofreu decoerência na construção deste site</span>
   </footer>
 
-  <script src="artigos.js?v=12"></script>
-  <script src="badges.js?v=12"></script>
-  <script src="script.js?v=12"></script>
+  <script src="artigos.js?v=13"></script>
+  <script src="badges.js?v=13"></script>
+  <script src="script.js?v=13"></script>
 </body>
 </html>

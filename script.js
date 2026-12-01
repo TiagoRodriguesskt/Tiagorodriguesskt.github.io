@@ -670,7 +670,7 @@ let rodarBell = () => {};
     saida.scrollTop = saida.scrollHeight;
   }
 
-  const SECOES = { inicio: 'inicio', sobre: 'inicio', bell: 'bell', projetos: 'projetos', certificacoes: 'certificacoes', certificados: 'certificacoes', mainframe: 'certificacoes', estudos: 'estudos', formacao: 'estudos', artigos: 'artigos', terminal: 'terminal', contato: 'contato' };
+  const SECOES = { pesquisa: 'pesquisa', atalhos: 'pesquisa', inicio: 'inicio', sobre: 'inicio', bell: 'bell', projetos: 'projetos', certificacoes: 'certificacoes', certificados: 'certificacoes', mainframe: 'certificacoes', estudos: 'estudos', formacao: 'estudos', artigos: 'artigos', terminal: 'terminal', contato: 'contato' };
 
   const ARQUIVOS = {
     'bloch.py':
@@ -700,6 +700,7 @@ measure q -> c;`,
   ls              lista as seções e arquivos
   cd <seção>      vai até uma seção (ex.: cd projetos)
   cat <arquivo>   mostra um arquivo (bloch.py, bell.qasm)
+  pesquisa        a pesquisa em andamento: Atalhos no Espaço-Tempo
   projetos        lista os projetos em destaque
   certificados    badges e certificado (--todos inclui os em andamento)
   formacao        mostra a formação acadêmica
@@ -734,11 +735,28 @@ measure q -> c;`,
     },
     projetos() {
       escrever(
-`Simulador_de_portas_quanticas/  ★ Qubit Lab: jogo de portas quânticas, 100 fases, simulador em NumPy
+`Atalhos-no-Espaco-Tempo/        ● pesquisa em andamento: warp drives e buracos de minhoca (digite pesquisa)
+Simulador_de_portas_quanticas/  ★ Qubit Lab: jogo de portas quânticas, 100 fases, simulador em NumPy
 meu_universo_cientifico/   emaranhamento, decoerência, três corpos, Manim…
 criptografia_de_cesar/     cifra clássica em Python
 Python_Cheat_Sheet/        referência de Python para ciência computacional`);
       escrever('digite github para ver todos os repositórios', 'ok');
+    },
+    pesquisa() {
+      escrever('Atalhos no Espaço-Tempo · estudo de 6 anos (dez/2026 – nov/2032)', 'ok');
+      escrever(
+`warp drives, buracos de minhoca atravessáveis, condições de energia e causalidade
+na Relatividade Geral, com os resultados reproduzidos em Python.
+
+  [●] ano 1  fundamentos                  ← agora
+  [ ] ano 2  relatividade geral
+  [ ] ano 3  condições de energia e causalidade
+  [ ] ano 4  energia negativa quântica
+  [ ] ano 5  fronteira e relatividade numérica
+  [ ] ano 6  monografia
+
+primeira simulação: buraco de minhoca de Morris & Thorne (1988)`);
+      escrever('digite cd pesquisa para ver na página', 'ok');
     },
     certificados(args) {
       // "certificados --todos" mostra também os badges em andamento
